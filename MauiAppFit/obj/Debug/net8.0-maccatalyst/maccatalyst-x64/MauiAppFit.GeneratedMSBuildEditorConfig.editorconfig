@@ -1,0 +1,65 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MauiAppFit
+build_property.ProjectDir = C:\Users\0200832311036\Desktop\MauiAppFit\MauiAppFit\MauiAppFit\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/Views/CadastroAtividade.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.Views.CadastroAtividade.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\CadastroAtividade.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\CadastroAtividade.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/Views/ListaAtividades.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.Views.ListaAtividades.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\ListaAtividades.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\ListaAtividades.xaml
+
+[C:/Users/0200832311036/Desktop/MauiAppFit/MauiAppFit/MauiAppFit/Views/Sobre.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppFit.Views.Sobre.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Sobre.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Sobre.xaml
