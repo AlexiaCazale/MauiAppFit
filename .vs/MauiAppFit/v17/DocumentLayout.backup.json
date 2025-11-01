@@ -3,48 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\sobre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\sobre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\listaatividades.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\listaatividades.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\cadastroatividade.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\cadastroatividade.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\listaatividades.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\listaatividades.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\listaatividades.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\listaatividades.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\helpers\\sqlitedatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\helpers\\sqlitedatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\cadastroatividade.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\cadastroatividade.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\models\\atividade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\models\\atividade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\viewmodels\\listaatividadesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\viewmodels\\listaatividadesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\viewmodels\\cadastroatividadeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\viewmodels\\cadastroatividadeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|c:\\users\\0200832311036\\desktop\\mauiappfit\\mauiappfit\\mauiappfit\\views\\cadastroatividade.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FF49B89-8E9F-4791-9B3B-E321783DE0EB}|MauiAppFit\\MauiAppFit.csproj|solutionrelative:mauiappfit\\views\\cadastroatividade.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,11 +26,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "ListaAtividades.xaml.cs",
               "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\ListaAtividades.xaml.cs",
               "RelativeDocumentMoniker": "MauiAppFit\\Views\\ListaAtividades.xaml.cs",
@@ -66,51 +38,12 @@
               "RelativeToolTip": "MauiAppFit\\Views\\ListaAtividades.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T00:23:47.951Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\App.xaml.cs",
-              "RelativeDocumentMoniker": "MauiAppFit\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\App.xaml.cs",
-              "RelativeToolTip": "MauiAppFit\\App.xaml.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwCQAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T00:06:26.37Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\App.xaml",
-              "RelativeDocumentMoniker": "MauiAppFit\\App.xaml",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\App.xaml",
-              "RelativeToolTip": "MauiAppFit\\App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-25T00:06:22.323Z",
+              "WhenOpened": "2025-11-01T01:00:09.25Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Sobre.xaml",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\Sobre.xaml",
-              "RelativeDocumentMoniker": "MauiAppFit\\Views\\Sobre.xaml",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\Sobre.xaml",
-              "RelativeToolTip": "MauiAppFit\\Views\\Sobre.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-24T23:25:23.927Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "ListaAtividades.xaml",
               "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\ListaAtividades.xaml",
               "RelativeDocumentMoniker": "MauiAppFit\\Views\\ListaAtividades.xaml",
@@ -118,85 +51,33 @@
               "RelativeToolTip": "MauiAppFit\\Views\\ListaAtividades.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-24T23:25:03.955Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CadastroAtividade.xaml",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\CadastroAtividade.xaml",
-              "RelativeDocumentMoniker": "MauiAppFit\\Views\\CadastroAtividade.xaml",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\CadastroAtividade.xaml",
-              "RelativeToolTip": "MauiAppFit\\Views\\CadastroAtividade.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-24T23:24:31.051Z",
+              "WhenOpened": "2025-11-01T00:59:50.113Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\AppShell.xaml",
-              "RelativeDocumentMoniker": "MauiAppFit\\AppShell.xaml",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\AppShell.xaml*",
-              "RelativeToolTip": "MauiAppFit\\AppShell.xaml*",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAmwA0AAAARAAAAAAAAAA==",
+              "Title": "CadastroAtividade.xaml",
+              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\CadastroAtividade.xaml",
+              "RelativeDocumentMoniker": "MauiAppFit\\Views\\CadastroAtividade.xaml",
+              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\CadastroAtividade.xaml*",
+              "RelativeToolTip": "MauiAppFit\\Views\\CadastroAtividade.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-24T22:49:19.703Z",
+              "WhenOpened": "2025-11-01T00:59:34.995Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Atividade.cs",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Models\\Atividade.cs",
-              "RelativeDocumentMoniker": "MauiAppFit\\Models\\Atividade.cs",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Models\\Atividade.cs",
-              "RelativeToolTip": "MauiAppFit\\Models\\Atividade.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T22:34:43.597Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ListaAtividadesViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\ViewModels\\ListaAtividadesViewModel.cs",
-              "RelativeDocumentMoniker": "MauiAppFit\\ViewModels\\ListaAtividadesViewModel.cs",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\ViewModels\\ListaAtividadesViewModel.cs",
-              "RelativeToolTip": "MauiAppFit\\ViewModels\\ListaAtividadesViewModel.cs",
+              "DocumentIndex": 3,
+              "Title": "CadastroAtividade.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\CadastroAtividade.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppFit\\Views\\CadastroAtividade.xaml.cs",
+              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Views\\CadastroAtividade.xaml.cs",
+              "RelativeToolTip": "MauiAppFit\\Views\\CadastroAtividade.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T22:29:14.611Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SQLiteDataBaseHelper.cs",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Helpers\\SQLiteDataBaseHelper.cs",
-              "RelativeDocumentMoniker": "MauiAppFit\\Helpers\\SQLiteDataBaseHelper.cs",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\Helpers\\SQLiteDataBaseHelper.cs",
-              "RelativeToolTip": "MauiAppFit\\Helpers\\SQLiteDataBaseHelper.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAIAwwC0AAABPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T22:28:56.46Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CadastroAtividadeViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\ViewModels\\CadastroAtividadeViewModel.cs",
-              "RelativeDocumentMoniker": "MauiAppFit\\ViewModels\\CadastroAtividadeViewModel.cs",
-              "ToolTip": "C:\\Users\\0200832311036\\Desktop\\MauiAppFit\\MauiAppFit\\MauiAppFit\\ViewModels\\CadastroAtividadeViewModel.cs",
-              "RelativeToolTip": "MauiAppFit\\ViewModels\\CadastroAtividadeViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T22:28:38.648Z",
+              "WhenOpened": "2025-11-01T00:59:29.129Z",
               "EditorCaption": ""
             }
           ]

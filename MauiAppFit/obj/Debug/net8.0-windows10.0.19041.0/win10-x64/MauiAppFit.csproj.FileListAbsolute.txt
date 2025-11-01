@@ -182,3 +182,4 @@ C:\Users\0200832311036\Desktop\MauiAppFit\MauiAppFit\MauiAppFit\bin\Debug\net8.0
 C:\Users\0200832311036\Desktop\MauiAppFit\MauiAppFit\MauiAppFit\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.core.dll
 C:\Users\0200832311036\Desktop\MauiAppFit\MauiAppFit\MauiAppFit\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.provider.e_sqlite3.dll
 C:\Users\0200832311036\Desktop\MauiAppFit\MauiAppFit\MauiAppFit\bin\Debug\net8.0-windows10.0.19041.0\win10-x64\e_sqlite3.dll
+C:\Users\0200832311036\Desktop\MauiAppFit\MauiAppFit\MauiAppFit\obj\Debug\net8.0-windows10.0.19041.0\win10-x64\MauiAppFit.sourcelink.json

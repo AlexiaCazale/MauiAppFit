@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MauiAppFit")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+7ae2753334f38d50021b5a0b6c4177dba70d5ca8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MauiAppFit")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MauiAppFit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
